@@ -85,6 +85,37 @@ Demo gratis con tu menú. [Conoce más →](https://neurosoft.dev/es/products/re
 - **El código es tuyo.** El repositorio, los servidores y las cuentas de las tiendas, a nombre de tu empresa.
 - **No desaparecemos.** Después del lanzamiento lo mantenemos, lo cuidamos y lo hacemos crecer contigo.
 
+## Mis apps para Mac
+
+Utilidades pequeñas que hago para mi día a día: nativas, sin publicidad y de código abierto, con licencia MIT.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gabrielminaya/mishot"><img src="assets/mac/mishot.png" alt="" width="56" align="left"></a>
+      <a href="https://github.com/gabrielminaya/mishot"><b>MiShot</b></a><br>
+      Capturas de pantalla: selecciona una zona, anótala y cópiala o guárdala.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gabrielminaya/midown"><img src="assets/mac/midown.png" alt="" width="56" align="left"></a>
+      <a href="https://github.com/gabrielminaya/midown"><b>MiDown</b></a><br>
+      Gestor de descargas en la barra de menú, con extensión para Brave y Chrome.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gabrielminaya/mizip"><img src="assets/mac/mizip.png" alt="" width="56" align="left"></a>
+      <a href="https://github.com/gabrielminaya/mizip"><b>MiZip</b></a><br>
+      Descompresor de RAR, ZIP, 7Z y más: doble clic y listo.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gabrielminaya/minode"><img src="assets/mac/minode.png" alt="" width="56" align="left"></a>
+      <a href="https://github.com/gabrielminaya/minode"><b>MiNode</b></a><br>
+      Los procesos de node que tienes corriendo, en la barra de menú.
+    </td>
+  </tr>
+</table>
+
 ## Stack
 
 <p>

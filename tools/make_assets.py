@@ -89,3 +89,9 @@ for scene, name in {"scene-web": "web", "scene-mobile": "mobile", "scene-chat": 
     rounded(WEB / f"public/images/{scene}.webp", OUT / f"services/{name}.webp", (840, 630), 28)
 for product in ("rental-cars", "restaurants", "lottery"):
     rounded(WEB / f"public/products/{product}/og.jpg", OUT / f"products/{product}.webp", (1200, 630), 28)
+
+# Personal Mac apps: their own icons, already rounded.
+(OUT / "mac").mkdir(exist_ok=True)
+for app in ("mishot", "midown", "mizip", "minode"):
+    icon = Image.open(APPS / f"mi/{app}/AppIcon.icns").convert("RGBA")
+    icon.resize((128, 128), Image.LANCZOS).save(OUT / f"mac/{app}.png", optimize=True)
