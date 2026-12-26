@@ -1,169 +1,129 @@
-<a href="https://neurosoft.dev"><img src="assets/header.svg" alt="Gabriel Minaya · Co-founder de neurosoft.dev" width="100%"></a>
+<a href="https://neurosoft.dev/es/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Gabriel Minaya, co-founder de Neurosoft. Sistemas, apps e inteligencia artificial para negocios." width="100%"></picture></a>
 
 <div align="center">
 
-[![neurosoft.dev](https://img.shields.io/badge/neurosoft.dev-0f1628?style=for-the-badge&logo=googlechrome&logoColor=b9e14b)](https://neurosoft.dev)
-[![Email](https://img.shields.io/badge/gminaya@neurosoft.dev-0f1628?style=for-the-badge&logo=maildotru&logoColor=b9e14b)](mailto:gminaya@neurosoft.dev)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-0f1628?style=for-the-badge&logo=whatsapp&logoColor=b9e14b)](https://wa.me/18294513026)
-[![Instagram](https://img.shields.io/badge/@neurosoft.dev-0f1628?style=for-the-badge&logo=instagram&logoColor=b9e14b)](https://www.instagram.com/neurosoft.dev/)
+**[neurosoft.dev](https://neurosoft.dev/es/)** · [gminaya@neurosoft.dev](mailto:gminaya@neurosoft.dev) · [WhatsApp](https://wa.me/18293646834) · [Instagram](https://www.instagram.com/neurosoft.dev/)
 
 </div>
 
-## <img src="assets/neurosoft-icon.svg" width="28" align="top"> Hola, soy Gabriel
+## Hola, soy Gabriel
 
-Soy **co-founder de [Neurosoft](https://neurosoft.dev)**, una empresa de desarrollo de sistemas e inteligencia artificial. Hacemos chatbots con IA, aplicaciones móviles y web, y la nube donde corren. Los hacemos a la medida de cada negocio, con un equipo que **sigue ahí después del lanzamiento**.
+Soy co-founder de **[Neurosoft](https://neurosoft.dev/es/)**. Llevamos negocios a lo digital, de punta a punta: sistemas, apps e IA, con un equipo que **sigue contigo después del lanzamiento**.
 
-`📍 Santiago, RD` · `📍 Whitehall, PA, EE. UU.` · `🗣️ Español · English` · `🕘 Lun–Vie, 9:00–18:00`
+Santiago, RD · Whitehall, PA, EE. UU. · Español e inglés
 
----
-
-## Lo que construimos
+## Lo que hacemos
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/services/ai.webp" alt="Un teléfono con una conversación conectado a una red neuronal" width="100%"><br>
-      <sub><b>Chatbots e IA</b></sub><br>
-      <b>Un asistente que atiende por ti</b><br>
-      En WhatsApp, en tu web o en Instagram: contesta lo de siempre, toma pedidos y citas a cualquier hora y le pasa a una persona lo que no sabe. Responde con tus datos, no con respuestas genéricas.
+      <img src="assets/services/web.webp" alt="Dos personas revisan su sistema en una computadora portátil" width="100%"><br>
+      <sub>Sistemas a la medida</sub><br>
+      <b>Del papel y el Excel a un solo sistema</b><br>
+      Pedidos, inventario y cobros en el navegador, sin instalar nada, con un panel para que tu equipo cambie precios, textos y usuarios.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/services/mobile.webp" alt="Dos teléfonos con una notificación" width="100%"><br>
-      <sub><b>Aplicaciones móviles</b></sub><br>
-      <b>Tu app en el teléfono de tus clientes</b><br>
-      En App Store y Google Play, con tu nombre. Para comprar, reservar o seguir pedidos, o para tu equipo en la calle. Con notificaciones y funcionamiento sin conexión.
+      <img src="assets/services/mobile.webp" alt="Un viajero usa una app en su celular" width="100%"><br>
+      <sub>Aplicaciones móviles</sub><br>
+      <b>Tus clientes y tu equipo, en el celular</b><br>
+      En la App Store y en Google Play, con tu nombre, con avisos al celular y funcionando sin conexión.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/services/web.webp" alt="Una ventana del navegador con código y un medidor de velocidad" width="100%"><br>
-      <sub><b>Aplicaciones web</b></sub><br>
-      <b>El sistema donde trabaja tu equipo</b><br>
-      Inventario, pedidos, reservas, cobros: lo que hoy vive en un Excel y en tres grupos de WhatsApp, en el navegador y sin instalar nada.
+      <img src="assets/services/ai.webp" alt="Una clienta escribe desde su celular en un café" width="100%"><br>
+      <sub>Chatbots e IA</sub><br>
+      <b>La atención y las tareas, en automático</b><br>
+      Contesta en WhatsApp, tu web o Instagram, toma pedidos y citas, y te pasa lo que no sabe. Con tus propios datos.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/services/cloud.webp" alt="Un armario de servidores bajo las nubes con una gráfica de monitoreo" width="100%"><br>
-      <sub><b>Nube</b></sub><br>
-      <b>Lo que lo sostiene, sin caerse</b><br>
-      Servidores, bases de datos y copias de seguridad en AWS, Azure o Google Cloud, con monitoreo y despliegues automáticos.
+      <img src="assets/services/cloud.webp" alt="Un técnico conecta un servidor en un centro de datos" width="100%"><br>
+      <sub>Nube y soporte</sub><br>
+      <b>Seguro, respaldado y siempre en línea</b><br>
+      En AWS, Azure o DigitalOcean, con monitoreo, copias de seguridad y conexión segura.
     </td>
   </tr>
 </table>
 
----
-
 ## Nuestros productos
 
-Además de lo que hacemos a la medida, en Neurosoft tenemos **productos propios**: el mismo trabajo, listo para un tipo de negocio y funcionando todos los días.
+Además de lo que hacemos a la medida, tenemos productos propios: el mismo trabajo, listo para un tipo de negocio y funcionando todos los días.
 
-### <img src="assets/products/brega-icon.svg" width="28" align="top"> Brega: software para rent car
+### Neurosoft for Rental Cars
 
-<a href="https://neurosoft.dev/es/products/brega/"><img src="assets/products/brega.jpg" alt="Brega: tus rentas, en orden" width="100%"></a>
+<a href="https://neurosoft.dev/es/products/rental-cars/"><img src="assets/products/rental-cars.webp" alt="Neurosoft for Rental Cars: Tus rentas, en orden" width="100%"></a>
 
-> **Tus rentas, en orden.** Reservas, entregas y cobros de tus carros en un solo panel, sin grupos de WhatsApp ni nada anotado dos veces.
+- **Las solicitudes, en una bandeja.** Entran desde tu catálogo o tu app con las fechas y los datos del cliente, y al equipo le suena el celular.
+- **Entregas y devoluciones con fotos.** El carro sale con sus fotos, el combustible y los kilómetros, y vuelve con los daños delante, listo para liquidar.
+- **El dinero pegado a cada reserva.** Cobros, mantenimiento y multas en su reserva, y el panel te dice tu neto sin sacar cuentas.
 
-| Pieza | Qué hace |
-| --- | --- |
-| **Catálogo** | Tu flota en un enlace con tu nombre, logo y dominio. El cliente elige fechas, cobertura y extras, ve el total y envía la solicitud. |
-| **El Desk** | La bandeja del equipo en el celular: suena con cada solicitud nueva, que se acepta o se descarta sin pasar por la oficina. |
-| **El panel** | Reservas, agenda, entregas, devoluciones, flota, clientes y cobros en el navegador. Cada entrega guarda las fotos, el combustible y los kilómetros. |
-| **App con tu marca** *(opcional)* | Tu app en App Store y Google Play, con notificaciones, chat por renta, puntos de lealtad y acceso con Apple o Google. |
-| **Cobro con tarjeta** | Se conecta a tu propia cuenta de **Stripe**: el cliente paga desde su reserva y el dinero llega a tu banco. |
+30 días gratis con tu flota. [Conoce más →](https://neurosoft.dev/es/products/rental-cars/)
 
-<details>
-<summary><b>🔒 Las reglas las pone el sistema, no la libreta</b></summary>
-<br>
+### Neurosoft for Restaurants
 
-- **Un carro, una reserva a la vez:** dos reservas del mismo vehículo nunca se cruzan, ni aunque se creen en el mismo segundo. Lo impide la base de datos, no solo la pantalla.
-- **No sale sin el anticipo:** el servidor no deja completar la entrega si falta el depósito mínimo.
-- **Los cobros no se borran:** se anulan con motivo y autor, y dejan de contar en los totales.
-- **Cada quien ve lo suyo:** administrador, encargado, agente, flota y contabilidad.
-- **Todo queda escrito:** auditoría con quién, desde dónde y cuándo.
-- **Los kilómetros solo suben,** y un carro en el taller no se puede rentar.
+<a href="https://neurosoft.dev/es/products/restaurants/"><img src="assets/products/restaurants.webp" alt="Neurosoft for Restaurants: Tu restaurante, de la mesa a la cuenta" width="100%"></a>
 
-**Pruébalo 30 días con tu flota.** Pagas por lo que rentas: sin mensualidad, sin costo de inscripción y sin límite de unidades.
+- **Mesas, caja y tabletas.** El mesero pide en la tableta, la comanda sale en la cocina y el cajero cobra en efectivo, tarjeta o mixto, con la propina aparte.
+- **El menú, con su receta.** Cada plato con sus modificadores y lo que gasta, para ver el costo y el margen de cada uno.
+- **Inventario y compras.** Cada venta descuenta su receta, la factura del suplidor se lee sola y avisa cuando hay que pedir.
 
-</details>
+Demo gratis con tu menú. [Conoce más →](https://neurosoft.dev/es/products/restaurants/)
 
-### <img src="assets/products/coconut-icon.svg" width="28" align="top"> Coconut: el sistema de tu banca de lotería
+### Neurosoft for Lottery
 
-<a href="https://neurosoft.dev/es/products/coconut/"><img src="assets/products/coconut.jpg" alt="Coconut: tu banca, bajo control" width="100%"></a>
+<a href="https://neurosoft.dev/es/products/lottery/"><img src="assets/products/lottery.webp" alt="Neurosoft for Lottery: Tu banca, bajo control" width="100%"></a>
 
-> **Tu banca, bajo control.** Vende en el POS, recibe los resultados solos, paga los premios y mira en vivo lo que se juega en cada banca, en un solo sistema.
+- **Venta y ticket al momento.** El cajero vende en el POS de mano, el celular o la computadora, y el ticket sale con su QR.
+- **Resultados y premios solos.** Los resultados llegan de las fuentes y cada premio se calcula sin que nadie lo haga a mano.
+- **El riesgo, en vivo.** Lo jugado a cada número al día, con aviso antes del tope, y la banca que debe no vende.
 
-| Pieza | Qué hace |
-| --- | --- |
-| **POS Android** | POS de mano Sunmi o PAX, celular con impresora térmica Bluetooth o tableta. Se instala con un QR y se actualiza solo. |
-| **POS de escritorio** | Para Windows y hecho para el teclado: `Alt+1…9` marca loterías, `F12` vende, `F10` reimprime, `F11` bloquea la caja. |
-| **Backoffice** | Monitoreo en vivo, bancas, cajeros y grupos, tickets, anulaciones, registro y reportes en PDF. |
-| **Resultados que llegan solos** | Se buscan en las fuentes de cada lotería en cuanto sortea y los premios se calculan solos. |
-| **Loterías y jugadas** | Dominicanas, Nueva York, Florida y Honduras. Quiniela, palé, tripleta y super palé, con venta anticipada. |
+30 días gratis con tus bancas. [Conoce más →](https://neurosoft.dev/es/products/lottery/)
 
-<details>
-<summary><b>🔒 Las reglas las pone el sistema, no el equipo</b></summary>
-<br>
+## Un equipo que se queda contigo
 
-- **La hora la pone el servidor:** cada lotería cierra 5 minutos antes de su sorteo, en su propia zona horaria. Cambiar el reloj del POS no abre nada.
-- **Una llave por equipo:** si un POS se pierde, una clave nueva lo desenlaza y deja de vender.
-- **Los topes no se pasan:** cada venta se guarda completa o no se guarda. Dos POS no pueden pasar el mismo tope a la vez, ni una venta reenviada se cobra dos veces.
-- **La banca que debe, no vende:** el POS se detiene hasta que la banca entrega lo que debe.
-- **Conteo a ciegas** en el cierre del cajero, con bloqueo tras 5 PIN equivocados.
-- **El riesgo, en vivo:** se actualiza cada 15 segundos, en ámbar cerca del tope y en rojo al llenarse.
-- **Ticket con QR:** el cliente comprueba si ganó sin app y sin cuenta.
-
-**Pruébalo 30 días con tus bancas,** con el POS y el backoffice completos y acompañamiento en el arranque.
-
-</details>
-
----
-
-## De la idea a producción, sin desaparecer al lanzar
-
-<a href="https://neurosoft.dev/es/#process"><img src="assets/process.webp" alt="Los seis pasos de un proyecto sobre una placa de circuito de papel: 01 Primera conversación, entendemos el problema; 02 Diseño y prototipo, lo ves antes de construirlo; 03 Entregas cortas, avances que puedes abrir; 04 Calidad, pruebas de verdad; 05 Lanzamiento, salimos a producción contigo; 06 Soporte continuo, nos quedamos." width="100%"></a>
-
-**El código es tuyo:** el repositorio, los servidores y las cuentas de las tiendas quedan a nombre de tu empresa.
-
----
+- **Precio y plazo por escrito.** Antes de empezar te mandamos la propuesta con el alcance, el plazo y el precio. La propuesta no cuesta nada.
+- **El código es tuyo.** El repositorio, los servidores y las cuentas de las tiendas, a nombre de tu empresa.
+- **No desaparecemos.** Después del lanzamiento lo mantenemos, lo cuidamos y lo hacemos crecer contigo.
 
 ## Stack
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-0f1628?style=flat-square&logo=typescript&logoColor=7d8bf2" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-0f1628?style=flat-square&logo=react&logoColor=7d8bf2" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-0f1628?style=flat-square&logo=nextdotjs&logoColor=7d8bf2" alt="Next.js">
-  <img src="https://img.shields.io/badge/Astro-0f1628?style=flat-square&logo=astro&logoColor=7d8bf2" alt="Astro">
-  <img src="https://img.shields.io/badge/Vite-0f1628?style=flat-square&logo=vite&logoColor=7d8bf2" alt="Vite">
-  <img src="https://img.shields.io/badge/Flutter-0f1628?style=flat-square&logo=flutter&logoColor=22b8cf" alt="Flutter">
-  <img src="https://img.shields.io/badge/Dart-0f1628?style=flat-square&logo=dart&logoColor=22b8cf" alt="Dart">
-  <img src="https://img.shields.io/badge/React_Native-0f1628?style=flat-square&logo=react&logoColor=22b8cf" alt="React Native">
-  <img src="https://img.shields.io/badge/Expo-0f1628?style=flat-square&logo=expo&logoColor=22b8cf" alt="Expo">
+  <img src="https://img.shields.io/badge/TypeScript-f2f2ef?style=flat-square&logo=typescript&logoColor=111216" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-f2f2ef?style=flat-square&logo=react&logoColor=111216" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-f2f2ef?style=flat-square&logo=nextdotjs&logoColor=111216" alt="Next.js">
+  <img src="https://img.shields.io/badge/Astro-f2f2ef?style=flat-square&logo=astro&logoColor=111216" alt="Astro">
+  <img src="https://img.shields.io/badge/Vite-f2f2ef?style=flat-square&logo=vite&logoColor=111216" alt="Vite">
+  <img src="https://img.shields.io/badge/Flutter-f2f2ef?style=flat-square&logo=flutter&logoColor=111216" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-f2f2ef?style=flat-square&logo=dart&logoColor=111216" alt="Dart">
+  <img src="https://img.shields.io/badge/React_Native-f2f2ef?style=flat-square&logo=react&logoColor=111216" alt="React Native">
+  <img src="https://img.shields.io/badge/Expo-f2f2ef?style=flat-square&logo=expo&logoColor=111216" alt="Expo">
   <br>
-  <img src="https://img.shields.io/badge/Python-0f1628?style=flat-square&logo=python&logoColor=b9e14b" alt="Python">
-  <img src="https://img.shields.io/badge/Django-0f1628?style=flat-square&logo=django&logoColor=b9e14b" alt="Django">
-  <img src="https://img.shields.io/badge/FastAPI-0f1628?style=flat-square&logo=fastapi&logoColor=b9e14b" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Node.js-0f1628?style=flat-square&logo=nodedotjs&logoColor=b9e14b" alt="Node.js">
-  <img src="https://img.shields.io/badge/Go-0f1628?style=flat-square&logo=go&logoColor=b9e14b" alt="Go">
-  <img src="https://img.shields.io/badge/PostgreSQL-0f1628?style=flat-square&logo=postgresql&logoColor=b9e14b" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/DuckDB-0f1628?style=flat-square&logo=duckdb&logoColor=b9e14b" alt="DuckDB">
+  <img src="https://img.shields.io/badge/Python-f2f2ef?style=flat-square&logo=python&logoColor=111216" alt="Python">
+  <img src="https://img.shields.io/badge/Django-f2f2ef?style=flat-square&logo=django&logoColor=111216" alt="Django">
+  <img src="https://img.shields.io/badge/FastAPI-f2f2ef?style=flat-square&logo=fastapi&logoColor=111216" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Node.js-f2f2ef?style=flat-square&logo=nodedotjs&logoColor=111216" alt="Node.js">
+  <img src="https://img.shields.io/badge/Go-f2f2ef?style=flat-square&logo=go&logoColor=111216" alt="Go">
+  <img src="https://img.shields.io/badge/PostgreSQL-f2f2ef?style=flat-square&logo=postgresql&logoColor=111216" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/DuckDB-f2f2ef?style=flat-square&logo=duckdb&logoColor=111216" alt="DuckDB">
   <br>
-  <img src="https://img.shields.io/badge/AWS-0f1628?style=flat-square&logo=amazonwebservices&logoColor=c98a4b" alt="AWS">
-  <img src="https://img.shields.io/badge/Azure-0f1628?style=flat-square&logo=microsoftazure&logoColor=c98a4b" alt="Azure">
-  <img src="https://img.shields.io/badge/Google_Cloud-0f1628?style=flat-square&logo=googlecloud&logoColor=c98a4b" alt="Google Cloud">
-  <img src="https://img.shields.io/badge/Docker-0f1628?style=flat-square&logo=docker&logoColor=c98a4b" alt="Docker">
-  <img src="https://img.shields.io/badge/Kubernetes-0f1628?style=flat-square&logo=kubernetes&logoColor=c98a4b" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/Terraform-0f1628?style=flat-square&logo=terraform&logoColor=c98a4b" alt="Terraform">
-  <img src="https://img.shields.io/badge/OpenAI-0f1628?style=flat-square&logo=openai&logoColor=34c38f" alt="OpenAI">
-  <img src="https://img.shields.io/badge/LangChain-0f1628?style=flat-square&logo=langchain&logoColor=34c38f" alt="LangChain">
+  <img src="https://img.shields.io/badge/AWS-f2f2ef?style=flat-square&logo=amazonwebservices&logoColor=111216" alt="AWS">
+  <img src="https://img.shields.io/badge/Azure-f2f2ef?style=flat-square&logo=microsoftazure&logoColor=111216" alt="Azure">
+  <img src="https://img.shields.io/badge/Google_Cloud-f2f2ef?style=flat-square&logo=googlecloud&logoColor=111216" alt="Google Cloud">
+  <img src="https://img.shields.io/badge/Docker-f2f2ef?style=flat-square&logo=docker&logoColor=111216" alt="Docker">
+  <img src="https://img.shields.io/badge/Kubernetes-f2f2ef?style=flat-square&logo=kubernetes&logoColor=111216" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/Terraform-f2f2ef?style=flat-square&logo=terraform&logoColor=111216" alt="Terraform">
+  <img src="https://img.shields.io/badge/OpenAI-f2f2ef?style=flat-square&logo=openai&logoColor=111216" alt="OpenAI">
+  <img src="https://img.shields.io/badge/LangChain-f2f2ef?style=flat-square&logo=langchain&logoColor=111216" alt="LangChain">
 </p>
-
----
 
 <div align="center">
 
-### ¿Tienes una idea, un proceso que se hace a mano o un sistema que hay que rehacer?
+### ¿Listo para empezar?
 
-[![Cuéntanos tu proyecto](https://img.shields.io/badge/Cuéntanos_tu_proyecto_→-b9e14b?style=for-the-badge)](https://neurosoft.dev/es/quote/)
+Cuéntanos qué necesitas y te respondemos con una propuesta, sin compromiso.
 
-<sub>Lunes a viernes, de 9:00 a 18:00 · Español e inglés · Trabajamos a distancia</sub>
+<a href="https://neurosoft.dev/es/quote/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-dark.svg"><img src="assets/cta-light.svg" alt="Cuéntanos tu proyecto" width="240"></picture></a>
+
+<sub>Lunes a viernes, de 9:00 a 18:00 · Trabajamos a distancia</sub>
 
 </div>
